@@ -1,0 +1,19 @@
+{
+  "repo": "example-org/platform",
+  "pull_requests": [
+    {
+      "number": 42,
+      "title": "Clarify active-customer definition in glossary",
+      "state": "merged",
+      "author": "dev.example",
+      "url": "https://github.example/example-org/platform/pull/42"
+    },
+    {
+      "number": 55,
+      "title": "Add read-only billing views",
+      "state": "open",
+      "author": "dev.example",
+      "url": "https://github.example/example-org/platform/pull/55"
+    }
+  ]
+}

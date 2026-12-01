@@ -1,0 +1,18 @@
+# Local env and secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Runtime
+server/logs/
+**/__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

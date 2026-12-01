@@ -1,0 +1,17 @@
+{
+  "query": "active customer",
+  "items": [
+    {
+      "repo": "example-org/platform",
+      "path": "docs/glossary.md",
+      "url": "https://github.example/example-org/platform/blob/main/docs/glossary.md",
+      "snippet": "An active customer has at least one invoiced order in the last 12 months."
+    },
+    {
+      "repo": "example-org/platform",
+      "path": "services/billing/README.md",
+      "url": "https://github.example/example-org/platform/blob/main/services/billing/README.md",
+      "snippet": "Billing uses v_active_customers; do not query the raw customers table for status."
+    }
+  ]
+}

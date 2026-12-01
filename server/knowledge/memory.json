@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "organization": "company",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "facts": [
+    {
+      "id": "example.active-customer",
+      "statement": "EXAMPLE: an active customer is one with at least one invoiced order in the last 12 months; customers with only quotes are not active.",
+      "category": "terminology",
+      "scope": "sales reporting",
+      "evidence": ["replace with a primary source, e.g. crm.v_active_customers definition or a policy URL"],
+      "status": "verified",
+      "memory_type": "fact",
+      "sensitivity": "public_internal",
+      "scope_ids": [],
+      "verified_at": "2026-11-27",
+      "review_after": "2027-02-25",
+      "verification": "Example entry for the starter server; replace with a real check."
+    },
+    {
+      "id": "example.scoped-billing",
+      "statement": "EXAMPLE: project proj-alpha uses billing view v_alpha_invoices; do not join raw ledger tables for status reports.",
+      "category": "data-access",
+      "scope": "billing",
+      "evidence": ["test fixture"],
+      "status": "verified",
+      "memory_type": "fact",
+      "sensitivity": "scoped",
+      "scope_ids": ["proj-alpha"],
+      "verified_at": "2026-11-27",
+      "review_after": "2027-02-25",
+      "verification": "Test fixture for scoped clearance."
+    },
+    {
+      "id": "example.restricted-deal",
+      "statement": "EXAMPLE: restricted work product for proj-secret — placeholder text only; real restricted facts must never be checked into a public kit.",
+      "category": "restricted",
+      "scope": "confidential engagement",
+      "evidence": ["test fixture"],
+      "status": "verified",
+      "memory_type": "fact",
+      "sensitivity": "restricted",
+      "scope_ids": ["proj-secret"],
+      "verified_at": "2026-11-27",
+      "review_after": "2027-02-25",
+      "verification": "Test fixture for restricted wall."
+    },
+    {
+      "id": "example.old-rule",
+      "statement": "EXAMPLE: an expired fact. Its review_after has passed, so memory_get never serves it.",
+      "category": "example",
+      "scope": "starter test data",
+      "evidence": ["test fixture"],
+      "status": "verified",
+      "sensitivity": "public_internal",
+      "verified_at": "2026-01-01",
+      "review_after": "2026-04-01",
+      "verification": "Test fixture."
+    },
+    {
+      "id": "example.proposed",
+      "statement": "EXAMPLE: a proposed fact. Not served until someone verifies it.",
+      "category": "example",
+      "scope": "starter test data",
+      "evidence": ["test fixture"],
+      "status": "proposed",
+      "sensitivity": "public_internal"
+    }
+  ]
+}

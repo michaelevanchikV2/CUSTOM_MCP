@@ -1,0 +1,17 @@
+{
+  "query": "active customer",
+  "matches": [
+    {
+      "channel": "#data-platform",
+      "ts": "2026-11-01T15:04:00Z",
+      "user": "analyst.example",
+      "text": "Reminder: active customer = invoiced order in last 12 months. Quotes alone do not count."
+    },
+    {
+      "channel": "#engineering",
+      "ts": "2026-11-10T09:22:00Z",
+      "user": "eng.example",
+      "text": "PR 42 updates the glossary to match the CRM view definition."
+    }
+  ]
+}
